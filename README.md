@@ -1,52 +1,93 @@
-# 👋 Hi, I'm Tilahun Goitom!
+# 👋 Hi, I'm Tilahun Goitom
 
-🎓 I'm currently pursuing my degree in Software Engineering at Mekelle University, where I’ve developed a strong foundation in computer science, software design, and modern development practices. I’ve also earned a Cisco Enterprise Level Certification, trained under experienced instructors at Mekelle University.
+🚀 Software Engineer | Mobile App Developer | Full-Stack Systems Builder | Agentic AI Engineer
 
----
+I design and build scalable web, mobile, and AI-powered systems using modern software engineering practices. My work combines backend architecture, full-stack product development, mobile-first experiences, and intelligent automation.
 
-💻 About Me
+I focus on solving real-world problems through clean architecture, reliable APIs, and practical AI systems that create measurable impact.
 
-I'm a passionate and versatile **Full-Stack Developer** with hands-on experience across a wide range of technologies and frameworks. I enjoy solving complex problems and building scalable, maintainable solutions for web, mobile, and backend systems.
-
----
-
-## 🚀 Tech Stack & Skills
-
-### 👨‍💻 Programming Languages:
-- Java | C++ | JavaScript | TypeScript | Python
-
-### ⚙️ Backend & Frameworks:
-- Spring Boot | Node.js | NestJS | Express.js | Python (for ML and automation)
-
-### 🌐 Frontend:
-- React | Next.js | Vue.js | HTML/CSS | Tailwind CSS
-
-### 🧠 Databases & ORMs:
-- MongoDB | PostgreSQL | MySQL | Prisma | TypeORM | SQL
-
-### 🛠️ Tools & Dev Practices:
-- Git & GitHub | Docker | REST APIs | MVC Architecture | CI/CD Basics
+> Building intelligent software that is useful, scalable, and human-centered.
 
 ---
 
-## 🤖 Interests & Projects
+## 🧠 Core Expertise
 
-- 💡 Machine Learning & AI with Python
-- 🌍 Full-stack web applications using modern frameworks
-- 🔧 Building APIs, backend services, and cloud-connected apps
-- 🧾 ERP & Business Logic systems (familiar with **Odoo**)
+- Mobile Application Development (Flutter, React Native)
+- Agentic AI Systems and RAG Workflows
+- Full-Stack Web Application Engineering
+- Backend Architecture and API Design
+- AI and Machine Learning Applications
+- Computer Vision and Intelligent Automation
+- Database Design and Performance Optimization
+- ERP and Business Logic Systems
 
 ---
 
-## 📫 Let's Connect!
+## 🚀 Tech Stack
 
-I'm always open to collaboration, learning opportunities, and contributing to open-source. Feel free to connect with me!
+### 👨‍💻 Languages
+Java • Python • TypeScript • JavaScript • C++
 
-- 💼LinkedIn: https://www.linkedin.com/in/tilahun-goitom-559401302/
-- ✉️ Email: tilahun1goitomg@gmail.com
+### 📱 Mobile
+Flutter • React Native
 
+### 🤖 AI / ML / Agentic Systems
+TensorFlow • Keras • Computer Vision • NLP • RAG Pipelines • Agentic AI
 
-> “Code is like humor. When you have to explain it, it’s bad.” – Cory House  
-> Let's build something great together. 🚀
->
-> https://tilahungoito.github.io/tilahun-tech-radar/
+### ⚙️ Backend & APIs
+NestJS • Node.js • Express.js • Spring Boot • RESTful Services
+
+### 🌐 Frontend
+React • Next.js • Vue.js • Tailwind CSS
+
+### 🧠 Databases & ORM
+PostgreSQL • MySQL • MongoDB • Prisma • TypeORM • SQLAlchemy
+
+### 🛠️ DevOps & Engineering Tools
+Docker • Git • GitHub • CI/CD • Linux
+
+---
+
+## 🏗️ Engineering Focus
+
+I am currently focused on building:
+
+- Intelligent mobile applications with real-world utility
+- Agentic AI assistants that can reason, retrieve, and execute tasks
+- Scalable backend systems for data-heavy platforms
+- AI-powered healthcare and business productivity systems
+- Reliable full-stack products with strong engineering foundations
+
+---
+
+## 🚀 Featured Projects
+
+### 🥗 Nourish Ethiopia AI
+AI-powered malnutrition detection and food recognition platform built with computer vision and deep learning.
+
+**Tech:** TensorFlow, Keras, OpenCV, FastAPI, React
+
+### 🧠 Agentic RAG Assistant
+Autonomous AI assistant for retrieval-augmented reasoning, contextual response generation, and workflow support.
+
+**Tech:** Python, LangChain, Vector Database, LLM APIs
+
+### 🏥 Healthcare Reporting Platform
+Centralized health reporting and analytics platform with intelligent automation and scalable backend services.
+
+**Tech:** NestJS, PostgreSQL, React, Docker
+
+---
+
+## 🎓 Education & Certifications
+
+- Software Engineering Degree - Mekelle University
+- Cisco Enterprise Networking Certification
+
+---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: [Tilahun Goitom](https://www.linkedin.com/in/tilahun-goitom-559401302/)
+- 📧 Email: tilahun1goitomg@gmail.com
+- 🌐 Portfolio: [tilahungoito.github.io/tilahun-tech-radar](https://tilahungoito.github.io/tilahun-tech-radar/)
