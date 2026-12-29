@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:0B1220,100:1E293B&text=Tilahun%20Goitom&fontColor=F8FAFC&fontSize=46&fontAlignY=40&desc=Software%20Engineer%20%C2%B7%20Fintech%2C%20ERP%20%26%20Health%20Systems%20%C2%B7%20Mekelle%2C%20Ethiopia&descAlignY=68&descSize=16&descColor=94A3B8" alt="Tilahun Goitom — Software Engineer building fintech, ERP and health systems in Mekelle, Ethiopia" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:0B1220,100:1E293B&text=Tilahun%20Goitom&fontColor=F8FAFC&fontSize=46&fontAlignY=40&desc=Software%20Engineer%20%C2%B7%20AI%2C%20ERP%20%26%20Health%20Systems%20%C2%B7%20Ethiopia&descAlignY=68&descSize=16&descColor=94A3B8" alt="Tilahun Goitom — Software Engineer building AI, ERP and health systems in Ethiopia" width="100%"/>
 
-<sub>Go &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Python / Django &nbsp;·&nbsp; PostgreSQL &nbsp;·&nbsp; Flutter &nbsp;·&nbsp; Applied AI</sub>
+<sub>Go &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Python / Django &nbsp;·&nbsp; PostgreSQL &nbsp;·&nbsp; Flutter &nbsp;·&nbsp; Applied AI &nbsp;·&nbsp; 🇪🇹 Ethiopia</sub>
 
 <br/><br/>
 
@@ -14,18 +14,53 @@
 
 <br/>
 
-I'm a software engineer, IT administrator and Cisco-certified network professional with a **B.Sc. in Software Engineering from Mekelle University**. I build **business-critical software for Ethiopia and Africa**: ledgers and ERP, pharmacy and hospital systems, marketplaces and payments. These are systems where correctness, auditability and offline-tolerant design matter more than demos.
+I'm a software engineer, IT administrator and Cisco-certified network professional with a **B.Sc. in Software Engineering from Mekelle University**. I build **business-critical software for Ethiopia and Africa**: applied AI for health and nutrition, ERP and ledgers, manufacturing and retail systems, marketplaces and payments. These are systems where correctness, auditability and offline-tolerant design matter more than demos.
 
 <br/>
 
-## Currently building: SERK products
+## 🎓 Graduation research: applied AI for health
 
-Production-minded platforms, mostly **Go + PostgreSQL** back ends with **Next.js** and **Flutter** clients, containerized and deployed with Docker, Kubernetes and Railway.
+My final-year research, built over two semesters, applies machine learning and LLMs to health and nutrition problems in Ethiopia. Each project ships as a working web app and a Flutter mobile client.
+
+### Nourish Ethiopia AI: nutrition recommender and child growth monitoring
+
+An AI-first system that gives parents personalised nutrition guidance, recognises local foods from a photo and flags child malnutrition early.
+
+- **Child health assessment:** WHO/UNICEF growth standards combined with a Random Forest model to classify *healthy, stunted, wasted or underweight*
+- **Food recognition:** a MobileNetV2 CNN identifies local dishes such as shiro, injera and gomen, then looks up nutrients in the **Ethiopian Food Composition Table (EFCT 2025)**
+- **Deficiency detection:** a real-time Nutrient Sufficiency Ratio engine that prioritises corrective meals (for example iron-rich lentils) when a child falls into a critical zone
+- **Nutrition education:** a GPT-4o chatbot grounded in the system's own nutrition data
+- **Built for low resources:** lazy model loading, memory reclamation for 512 MB hosts and a local-first mobile client with atomic sync
+- **Privacy by design:** trained on synthetic data that follows WHO z-score distributions, so no protected health information is used
+
+`Python` `FastAPI` `TensorFlow / Keras` `scikit-learn` `Next.js` `Flutter` `PostgreSQL` `Prisma`
+
+### HealthyDoc and RealDoc: AI health assistant (web and mobile)
+
+[**HealthyDoc**](https://github.com/tilahungoito/healthydoc) is the web app. [**RealDoc**](https://github.com/tilahungoito/healthAssistaint-mobileApp) is the Flutter app with the same functionality.
+
+- **AI symptom analysis and AI doctor consultation** using Llama 3.1 on Groq
+- **Medical image detection:** CNN models for **malaria** (blood-cell images) and **pneumonia** (chest X-rays)
+- **Body scanner:** a visual body map for symptom analysis
+- **Health facility finder:** nearby hospitals, clinics and pharmacies on an interactive map
+- **Voice input** and full **English / Amharic / Tigrinya** support
+- **Secure accounts:** Better Auth with Google sign-in, a guest mode and a private health history
+
+`Next.js 16` `TypeScript` `Flutter` `Python` `TensorFlow` `Prisma` `PostgreSQL` `Groq`
+
+<br/>
+
+## 🏭 Currently building: SERK products
+
+Production-minded platforms for Ethiopian businesses, mostly **Go, Django and PostgreSQL** back ends with **Next.js** and **Flutter** clients, containerized and deployed with Docker, Kubernetes and Railway.
 
 | Product | What it is | Stack | Status |
 |---|---|---|---|
-| **SERK Finance ERP** | IFRS-oriented accounting and ERP for Ethiopian and African businesses: double-entry ledger with maker-checker approval, sales, purchases, inventory, payroll, VAT and period close | Go · PostgreSQL · TypeScript | Release candidate |
+| **SERK Finance ERP** | IFRS-oriented accounting and ERP: double-entry ledger with maker-checker approval, sales, purchases, inventory, payroll, VAT and period close | Go · PostgreSQL · TypeScript | Release candidate |
+| **Manufacturing ERP / MES** | ERP and shop-floor system for **construction-materials manufacturing** (PVC, HDPE and PPR pipes and fittings): append-only inventory ledger, versioned BOMs and formulas, production orders, QC, MRP, costing and accounting, with offline factory-floor terminals | Django · DRF · PostgreSQL · Redis · Celery | Architecture and implementation |
+| **SERK Mill** | Point of sale and mini-ERP for grain mills: offline-first Flutter cashier app, thermal receipt printing, row-level security and Amharic / Tigrinya / English UI | PostgreSQL · Django · Flutter | v2.0 |
 | **SERK PharmaOS** | Pharmacy operating system: secure POS, mini-ERP, built-in intelligence and multi-branch management | Python · PostgreSQL · TypeScript · Docker | Release candidate |
+| **Duka** | Offline-first shop manager for retail and wholesale, with conflict-free sync, reservations, scan-to-receive and a portable company file | Node.js · PostgreSQL · PWA | In development |
 | **SerkBirr** | Peer-to-peer USDT ↔ ETB trading PWA with escrow, KYC, merchant tools and an admin console | Go · Next.js · PostgreSQL · Solidity | In testing (test networks) |
 | **Bider** | Configurable auction platform: PWA, wallet payments and a deterministic winner-selection formula engine | TypeScript · PostgreSQL | In development |
 
@@ -35,23 +70,22 @@ Production-minded platforms, mostly **Go + PostgreSQL** back ends with **Next.js
 
 ## Other systems I've built
 
-- **Multi-branch restaurant, delivery and hotel management**: Django 5, Alpine.js, offline-capable, with an English and Amharic user manual
-- **Furniture e-commerce platform**: omnichannel storefront, customer order tracking and staff back office, as a Docker-based monorepo
-- **Job and freelance marketplace PWA**: AI-parsed CVs, explainable matching, a lightweight ATS and milestone escrow, on Next.js and PostgreSQL with pgvector
+- **Multi-branch restaurant, delivery and hotel management:** Django 5, Alpine.js, offline-capable, with an English and Amharic user manual
+- **Furniture e-commerce platform:** omnichannel storefront, order tracking and staff back office, as a Docker-based monorepo
+- **Job and freelance marketplace PWA:** AI-parsed CVs, explainable matching, a lightweight ATS and milestone escrow, on Next.js and PostgreSQL with pgvector
 - **Tender and auction hub** for Ethiopia, built as an installable PWA
-- **Mining bureau governance system**: NestJS API with a Next.js interface
-- **Health insurance management (EHealthSuite)**: contributor on a multi-tenant NestJS and PostgreSQL platform covering policies, members, claims and fraud rules
+- **Mining bureau governance system:** NestJS and PostGIS API with a Next.js interface
+- **Health insurance management (EHealthSuite):** contributor on a multi-tenant NestJS and PostgreSQL platform covering policies, members, claims and fraud rules
 
 <br/>
 
-## Open-source and public work
+## Public repositories
 
 | Project | Description | Stack |
 |---|---|---|
-| [**HealthyDoc**](https://github.com/tilahungoito/healthydoc) | AI health assistant: symptom analysis, AI doctor chat, malaria and pneumonia detection from images, facility finder, English / Amharic / Tigrinya | Next.js 16 · TypeScript · Prisma · PostgreSQL · Python |
-| [**RealDoc**](https://github.com/tilahungoito/healthAssistaint-mobileApp) | Flutter mobile companion to HealthyDoc with the same AI features and Google sign-in | Flutter · Dart |
 | [**FindProducts**](https://github.com/tilahungoito/Findproducts) · [live](https://findproducts-2.onrender.com/) | Full-stack marketplace for listing and trading products, with Google OAuth and JWT sessions | MERN · Vite |
 | [**Heart disease predictor**](https://github.com/tilahungoito/CodeAlpha_diseases_predictor) | Flask web app that predicts heart disease risk with machine learning | Python · Flask · scikit-learn |
+| [**Credit scoring model**](https://github.com/tilahungoito/CodeAlpha_score_predictor) | Credit scoring model built from scratch in Python | Python |
 | [**Data Science (COIL)**](https://github.com/tilahungoito/TrainingDataScience-tomasmore) | Coursework from the COIL data science programme with Thomas More | Python · Jupyter |
 
 <br/>
@@ -111,6 +145,7 @@ Production-minded platforms, mostly **Go + PostgreSQL** back ends with **Next.js
 </td></tr>
 <tr><td><b>Infra &amp; networking</b></td><td>
 
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
@@ -154,7 +189,7 @@ Production-minded platforms, mostly **Go + PostgreSQL** back ends with **Next.js
 
 ## Education &amp; certifications
 
-**B.Sc. Software Engineering**, Mekelle University &nbsp;·&nbsp; **Cisco** Enterprise Networking &nbsp;·&nbsp; **Data Science COIL**, Thomas More
+**B.Sc. Software Engineering**, Mekelle University &nbsp;·&nbsp; **Cisco** Enterprise Networking &nbsp;·&nbsp; **Data Science COIL**, Thomas More (Belgium)
 
 <br/>
 
