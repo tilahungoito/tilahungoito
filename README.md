@@ -22,11 +22,11 @@ Child malnutrition assessment (WHO growth standards + Random Forest), local-food
 AI health assistant with symptom analysis, AI doctor chat, CNN malaria and pneumonia detection, a facility finder, and English / Amharic / Tigrinya support.
 `Next.js` `Flutter` `TensorFlow` `PostgreSQL`
 
-**📒 SERK business platform** · *private*
+**📒 SERK business platform** · *private* · [Finance ERP write-up](https://github.com/tilahungoito/serk-finance-erp)
 IFRS-oriented finance ERP (double-entry ledger, maker-checker approvals, VAT, payroll), grain-mill and pharmacy POS with offline-first Flutter clients, and a P2P payments platform with escrow.
 `Go` `Django` `PostgreSQL` `Flutter` `Docker`
 
-**🏭 Manufacturing ERP / MES** · *private*
+**🏭 Manufacturing ERP / MES** · *private* · [write-up](https://github.com/tilahungoito/manufacturing-erp-mes)
 Construction-materials (PVC, HDPE, PPR pipe) plant system with an append-only inventory ledger, versioned BOMs, QC, MRP, costing and offline shop-floor terminals.
 `Django` `DRF` `PostgreSQL` `Redis` `Celery`
 
