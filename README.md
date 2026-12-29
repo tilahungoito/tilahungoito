@@ -2,6 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:0B1220,100:1E293B&text=Tilahun%20Goitom&fontColor=F8FAFC&fontSize=46&fontAlignY=40&desc=Software%20Engineer%20%C2%B7%20AI%2C%20ERP%20%26%20Health%20Systems%20%C2%B7%20Ethiopia&descAlignY=68&descSize=16&descColor=94A3B8" alt="Tilahun Goitom — Software Engineer building AI, ERP and health systems in Ethiopia" width="100%"/>
 
+<a href="https://tilahungoitomg.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=720&height=36&lines=Building+AI+for+health+and+nutrition+in+Ethiopia;Designing+auditable+ERP+and+finance+systems;Shipping+offline-first+mobile+and+web+products" alt="Typing animation" />
+</a>
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-0B1220?style=flat-square&logo=googlechrome&logoColor=white)](https://tilahungoitomg.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tilahun-goitom-559401302/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:tilahun1goitomg@gmail.com)
@@ -46,6 +50,16 @@ Construction-materials (PVC, HDPE, PPR pipe) plant system with an append-only in
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
 Also: NestJS · .NET · Node.js · React Native · Redis · Solidity · Cisco networking
+
+## Contribution activity
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tilahungoito/tilahungoito/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tilahungoito/tilahungoito/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/tilahungoito/tilahungoito/output/github-contribution-grid-snake.svg">
+</picture>
+</div>
 
 ## Contact
 
