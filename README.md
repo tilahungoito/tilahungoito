@@ -2,13 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F0C29,45:302B63,100:00C2FF&text=Tilahun%20Goitom&fontColor=FFFFFF&fontSize=56&fontAlignY=36&animation=twinkling&desc=Agentic%20AI%20%C2%B7%20Machine%20Learning%20%C2%B7%20ERP%20%26%20Health%20Systems%20%C2%B7%20Ethiopia&descAlignY=58&descSize=18&descColor=A5F3FC" alt="Tilahun Goitom — Agentic AI, Machine Learning, ERP and Health Systems, Ethiopia" width="100%"/>
 
-<a href="https://tilahungoitomg.vercel.app/">
+<a href="https://tilahun.pro.et">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=40&lines=Building+AI+agents+that+plan%2C+use+tools+and+stay+in+bounds;Training+vision+and+tabular+models+in+Google+Colab;Shipping+ML+into+real+web+and+mobile+products;Auditable+ERP+and+finance+systems+for+Africa" alt="Typing animation" />
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tilahungoitomg.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tilahun.pro.et)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tilahun-goitom-559401302/)
 [![Email](https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tilahun1goitomg@gmail.com)
 
@@ -117,6 +117,6 @@ Also: NestJS · .NET · Node.js · React Native · Redis · Solidity · Cisco ne
 
 ## 📬 Contact
 
-Open to engineering roles and collaborations: [portfolio](https://tilahungoitomg.vercel.app/) · [email](mailto:tilahun1goitomg@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tilahun-goitom-559401302/)
+Open to engineering roles and collaborations: [portfolio](https://tilahun.pro.et) · [email](mailto:tilahun1goitomg@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tilahun-goitom-559401302/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:00C2FF,50:302B63,100:0F0C29&section=footer&animation=fadeIn" width="100%" alt=""/>
