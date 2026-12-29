@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:0B1220,100:1E293B&text=Tilahun%20Goitom&fontColor=F8FAFC&fontSize=46&fontAlignY=40&desc=Software%20Engineer%20%C2%B7%20AI%2C%20ERP%20%26%20Health%20Systems%20%C2%B7%20Ethiopia&descAlignY=68&descSize=16&descColor=94A3B8" alt="Tilahun Goitom — Software Engineer building AI, ERP and health systems in Ethiopia" width="100%"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0B1220?style=flat-square&logo=googlechrome&logoColor=white)](https://tilahungoito.github.io/tilahun-tech-radar/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0B1220?style=flat-square&logo=googlechrome&logoColor=white)](https://tilahungoitomg.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tilahun-goitom-559401302/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:tilahun1goitomg@gmail.com)
 
@@ -49,4 +49,4 @@ Also: NestJS · .NET · Node.js · React Native · Redis · Solidity · Cisco ne
 
 ## Contact
 
-Open to engineering roles and collaborations: [email](mailto:tilahun1goitomg@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tilahun-goitom-559401302/)
+Open to engineering roles and collaborations: [portfolio](https://tilahungoitomg.vercel.app/) · [email](mailto:tilahun1goitomg@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tilahun-goitom-559401302/)
