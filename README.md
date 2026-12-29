@@ -16,7 +16,7 @@
 
 <br/>
 
-I build **AI that ships**: agents with guardrails, machine-learning models trained on real image and tabular data, and the production software around them, from health assistants to ERP and finance systems for Ethiopia and Africa. B.Sc. in Software Engineering (Mekelle University), Cisco-certified.
+I build **AI that ships**: agents with guardrails, machine-learning models trained on real image and tabular data, and the production software around them, from health assistants to ERP and finance systems for Ethiopia and Africa. B.Sc. in Software Engineering (Mekelle University), Cisco Networking Academy trained.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:7C3AED,50:22D3EE,100:EC4899&animation=fadeIn" width="100%" alt=""/>
 
