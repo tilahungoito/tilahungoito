@@ -14,7 +14,7 @@ I build **business-critical software for Ethiopia and Africa**: applied AI for h
 
 ## Selected work
 
-**🥗 Nourish Ethiopia AI** · *graduation research*
+**🥗 Nourish Ethiopia AI** · *graduation research* · [write-up](https://github.com/tilahungoito/nourish-ethiopia-ai)
 Child malnutrition assessment (WHO growth standards + Random Forest), local-food recognition (MobileNetV2 on Ethiopian dishes, matched to the EFCT 2025 food table) and a nutrition-education chatbot, with a local-first mobile client.
 `Python` `FastAPI` `TensorFlow` `Next.js` `Flutter`
 
