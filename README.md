@@ -79,6 +79,10 @@ IFRS-oriented finance ERP (double-entry ledger, maker-checker approvals, VAT, pa
 Construction-materials (PVC, HDPE, PPR pipe) plant system with an append-only inventory ledger, versioned BOMs, QC, MRP, costing and offline shop-floor terminals.
 `Django` `DRF` `PostgreSQL` `Redis` `Celery`
 
+**🔗 ledger-seal** · *open source* · [code and tests](https://github.com/tilahungoito/ledger-seal) · [try it live](https://tilahun.pro.et/#proof)
+Shows when someone quietly changes an old record, using a SHA-256 hash chain. No dependencies.
+`JavaScript` `Node.js`
+
 <sub>Private projects are available as architecture walkthroughs and demos on request.</sub>
 
 ## 🛠️ Stack
